@@ -1,8 +1,10 @@
 # Dependencias
 node_modules/
+web/node_modules/
 
-# Build TypeScript
+# Build TypeScript e Vite
 dist/
+web/dist/
 
 # Variaveis de ambiente
 .env
